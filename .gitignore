@@ -1,0 +1,10 @@
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# FastAPI / Python
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/*.pyc
